@@ -2,7 +2,7 @@
 
 **Introduction**
 
-While building this project, I made a few decisions about the tools, features and approach to use. The aim was to keep the application simple, useful and easy to understand.
+While building this project, I made decisions about the tools, features and approach to use. My aim was to keep the application simple, useful and easy to understand.
 
 **1. Why I Chose Python**
 
@@ -26,9 +26,13 @@ I selected these metrics because they help identify common technical and on-page
 
 **4. How the SEO Score Is Calculated**
 
-I decided to calculate the SEO score using Python instead of AI. Each of the five SEO metrics contributes up to 20 points, making the total score 100.
+I decided to calculate the SEO score using Python instead of AI. Each of the five SEO checks can contribute up to 20 points, making the maximum score 100.
 
-This keeps the scoring process consistent and based on the actual audit results.
+For the broken-link check, points are awarded only when at least one internal link has been checked and none of the checked links are broken. If no internal links are checked, those points are not awarded.
+
+This makes the scoring process more meaningful because the application does not assume that links are working when none have actually been checked.
+
+The score is based on the project's own rules and is not an official Google SEO score.
 
 **5. Why I Used FastAPI and Streamlit**
 
@@ -39,8 +43,6 @@ I chose Streamlit to build a simple dashboard where users can enter a website UR
 **6. Why I Used Groq API**
 
 I used the Groq API to generate an AI-powered 7-day SEO improvement plan. The AI uses the audit results to suggest practical improvements and arrange them by priority.
-
-The AI is responsible for generating recommendations, while Python handles the actual SEO analysis and score calculation.
 
 **7. Why I Used Pytest**
 
