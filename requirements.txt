@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+requests
+beautifulsoup4
+pydantic
+pytest
+python-dotenv
+groq
