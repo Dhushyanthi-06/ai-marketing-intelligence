@@ -31,18 +31,22 @@ This project was built using:
 - Pytest – Used to test the application.
 
 Project Folder Structure
-
 ai-marketing-intelligence/
+│
 ├── ai/
 │   └── recommendations.py
+│
 ├── analyzer/
 │   ├── __init__.py
 │   └── seo_analyzer.py
+│
 ├── crawler/
 │   ├── __init__.py
 │   └── crawler.py
+│
 ├── tests/
 │   └── test_analyzer.py
+│
 ├── app.py
 ├── main.py
 ├── requirements.txt
