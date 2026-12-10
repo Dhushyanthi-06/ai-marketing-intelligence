@@ -30,7 +30,7 @@ This project was built using:
 - Groq API – Used to generate AI-powered SEO recommendations.
 - Pytest – Used to test the application.
 
-Project Folder Structure 
+Project Folder Structure
 
 ai-marketing-intelligence/
 ├── ai/
