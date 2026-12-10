@@ -10,13 +10,13 @@ The main idea behind this project is to make SEO analysis easier, especially for
 
 What Can This Project Do?
 
-- Scan websites:** Visits internal pages and collects information from them.
-- Check SEO elements:** Looks at page titles, meta descriptions, headings, canonical tags and structured data.
-- Find broken links:** Checks internal links and reports links that return errors.
-- Calculate an SEO score:** Gives the website a score out of 100 based on the audit results.
-- Generate AI suggestions:** Creates a 7-day action plan with suggestions arranged by priority.
-- Display results:** Shows the audit results through a simple web dashboard.
-- Provide an API:** Allows other applications to send a website URL and receive SEO audit results.
+- **Scan websites:** Visits internal pages and collects information from them.
+- **Check SEO elements:** Looks at page titles, meta descriptions, headings, canonical tags and structured data.
+- **Find broken links:** Checks internal links and reports links that return errors.
+- **Calculate an SEO score:** Gives the website a score out of 100 based on the audit results.
+- **Generate AI suggestions:** Creates a 7-day action plan with suggestions arranged by priority.
+- **Display results:** Shows the audit results through a simple web dashboard.
+- **Provide an API:** Allows other applications to send a website URL and receive SEO audit results.
 
 Technologies Used
 
