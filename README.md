@@ -31,6 +31,7 @@ This project was built using:
 - Pytest – Used to test the application.
 
 Project Folder Structure
+```text
 ai-marketing-intelligence/
 │
 ├── ai/
@@ -54,6 +55,7 @@ ai-marketing-intelligence/
 ├── RESULTS.md
 ├── DECISIONS.md
 └── AI_USAGE.md
+```
 
 How to Run the Project
 
